@@ -1,0 +1,166 @@
+{
+    "data_source": "REST_API",
+    "total_students": 8,
+    "records": [
+        {
+            "roll_no": "25R21A6701",
+            "name": "Aarav Sharma",
+            "section": "CSE(DS)-E",
+            "marks": {
+                "python": 88,
+                "dbms": 82,
+                "ai_ml": 91,
+                "data_analytics": 85
+            },
+            "total": 346,
+            "percentage": 86.5,
+            "grade": "A",
+            "mentor": {
+                "name": "Leanne Graham",
+                "email": "Sincere@april.biz",
+                "organization": "Romaguera-Crona",
+                "city": "Gwenborough"
+            }
+        },
+        {
+            "roll_no": "25R21A6702",
+            "name": "Diya Reddy",
+            "section": "CSE(DS)-E",
+            "marks": {
+                "python": 94,
+                "dbms": 89,
+                "ai_ml": 92,
+                "data_analytics": 96
+            },
+            "total": 371,
+            "percentage": 92.75,
+            "grade": "A+",
+            "mentor": {
+                "name": "Ervin Howell",
+                "email": "Shanna@melissa.tv",
+                "organization": "Deckow-Crist",
+                "city": "Wisokyburgh"
+            }
+        },
+        {
+            "roll_no": "25R21A6703",
+            "name": "Karthik Nair",
+            "section": "CSE(DS)-E",
+            "marks": {
+                "python": 72,
+                "dbms": 68,
+                "ai_ml": 74,
+                "data_analytics": 70
+            },
+            "total": 284,
+            "percentage": 71.0,
+            "grade": "B",
+            "mentor": {
+                "name": "Clementine Bauch",
+                "email": "Nathan@yesenia.net",
+                "organization": "Romaguera-Jacobson",
+                "city": "McKenziehaven"
+            }
+        },
+        {
+            "roll_no": "25R21A6704",
+            "name": "Sneha Patel",
+            "section": "CSE(DS)-E",
+            "marks": {
+                "python": 85,
+                "dbms": 90,
+                "ai_ml": 88,
+                "data_analytics": 84
+            },
+            "total": 347,
+            "percentage": 86.75,
+            "grade": "A",
+            "mentor": {
+                "name": "Patricia Lebsack",
+                "email": "Julianne.OConner@kory.org",
+                "organization": "Robel-Corkery",
+                "city": "South Elvis"
+            }
+        },
+        {
+            "roll_no": "25R21A6705",
+            "name": "Rohan Verma",
+            "section": "CSE(DS)-E",
+            "marks": {
+                "python": 58,
+                "dbms": 61,
+                "ai_ml": 55,
+                "data_analytics": 60
+            },
+            "total": 234,
+            "percentage": 58.5,
+            "grade": "D",
+            "mentor": {
+                "name": "Chelsey Dietrich",
+                "email": "Lucio_Hettinger@annie.ca",
+                "organization": "Keebler LLC",
+                "city": "Roscoeview"
+            }
+        },
+        {
+            "roll_no": "25R21A6706",
+            "name": "Ananya Rao",
+            "section": "CSE(DS)-E",
+            "marks": {
+                "python": 91,
+                "dbms": 95,
+                "ai_ml": 89,
+                "data_analytics": 93
+            },
+            "total": 368,
+            "percentage": 92.0,
+            "grade": "A+",
+            "mentor": {
+                "name": "Mrs. Dennis Schulist",
+                "email": "Karley_Dach@jasper.info",
+                "organization": "Considine-Lockman",
+                "city": "South Christy"
+            }
+        },
+        {
+            "roll_no": "25R21A6707",
+            "name": "Vikram Singh",
+            "section": "CSE(DS)-E",
+            "marks": {
+                "python": 45,
+                "dbms": 42,
+                "ai_ml": 48,
+                "data_analytics": 40
+            },
+            "total": 175,
+            "percentage": 43.75,
+            "grade": "F",
+            "mentor": {
+                "name": "Kurtis Weissnat",
+                "email": "Telly.Hoeger@billy.biz",
+                "organization": "Johns Group",
+                "city": "Howemouth"
+            }
+        },
+        {
+            "roll_no": "25R21A6708",
+            "name": "Meghana Iyer",
+            "section": "CSE(DS)-E",
+            "marks": {
+                "python": 79,
+                "dbms": 83,
+                "ai_ml": 80,
+                "data_analytics": 77
+            },
+            "total": 319,
+            "percentage": 79.75,
+            "grade": "B",
+            "mentor": {
+                "name": "Nicholas Runolfsdottir V",
+                "email": "Sherwood@rosamond.me",
+                "organization": "Abernathy Group",
+                "city": "Aliyaview"
+            }
+        }
+    ]
+}

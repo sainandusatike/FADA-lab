@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "name": "Leanne Graham",
+    "email": "Sincere@april.biz",
+    "company": {
+      "name": "Romaguera-Crona"
+    },
+    "address": {
+      "city": "Gwenborough"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Ervin Howell",
+    "email": "Shanna@melissa.tv",
+    "company": {
+      "name": "Deckow-Crist"
+    },
+    "address": {
+      "city": "Wisokyburgh"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Clementine Bauch",
+    "email": "Nathan@yesenia.net",
+    "company": {
+      "name": "Romaguera-Jacobson"
+    },
+    "address": {
+      "city": "McKenziehaven"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Patricia Lebsack",
+    "email": "Julianne.OConner@kory.org",
+    "company": {
+      "name": "Robel-Corkery"
+    },
+    "address": {
+      "city": "South Elvis"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Chelsey Dietrich",
+    "email": "Lucio_Hettinger@annie.ca",
+    "company": {
+      "name": "Keebler LLC"
+    },
+    "address": {
+      "city": "Roscoeview"
+    }
+  },
+  {
+    "id": 6,
+    "name": "Mrs. Dennis Schulist",
+    "email": "Karley_Dach@jasper.info",
+    "company": {
+      "name": "Considine-Lockman"
+    },
+    "address": {
+      "city": "South Christy"
+    }
+  },
+  {
+    "id": 7,
+    "name": "Kurtis Weissnat",
+    "email": "Telly.Hoeger@billy.biz",
+    "company": {
+      "name": "Johns Group"
+    },
+    "address": {
+      "city": "Howemouth"
+    }
+  },
+  {
+    "id": 8,
+    "name": "Nicholas Runolfsdottir V",
+    "email": "Sherwood@rosamond.me",
+    "company": {
+      "name": "Abernathy Group"
+    },
+    "address": {
+      "city": "Aliyaview"
+    }
+  }
+]
